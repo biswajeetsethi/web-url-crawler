@@ -1,0 +1,7 @@
+=== Crawl started: 2026-09-28 22:05:07 ===
+Starting crawl at: https://static.icare.nsw.gov.au
+Crawling (1/2000): https://static.icare.nsw.gov.au
+
+Done! Found 5 unique URLs.
+Saved URL list to: found_urls.xlsx
+=== Crawl finished: 2026-09-28 22:05:08 (took 0:00:01.218384) ===

@@ -1,0 +1,14 @@
+=== Crawl started: 2026-09-28 22:02:55 ===
+Starting crawl at: https://providerportal.icare.nsw.gov.au
+Crawling (1/2000): https://providerportal.icare.nsw.gov.au
+Crawling (2/2000): https://providerportal.icare.nsw.gov.au/
+Crawling (3/2000): https://providerportal.icare.nsw.gov.au/Account/Login
+Crawling (4/2000): https://providerportal.icare.nsw.gov.au/Home/About
+Crawling (5/2000): https://providerportal.icare.nsw.gov.au/Home/Contact
+Crawling (6/2000): https://providerportal.icare.nsw.gov.au/Home/TermsAndConditions
+Crawling (7/2000): https://providerportal.icare.nsw.gov.au/Account/WindowsLogin
+Crawling (8/2000): https://providerportal.icare.nsw.gov.au/UserManagement/ForgotPassword
+
+Done! Found 19 unique URLs.
+Saved URL list to: found_urls.xlsx
+=== Crawl finished: 2026-09-28 22:03:02 (took 0:00:07.250576) ===
